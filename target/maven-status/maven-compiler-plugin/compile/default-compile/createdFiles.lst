@@ -1,0 +1,6 @@
+app\AuthService$Result.class
+app\AuthService.class
+app\PasswordResetService.class
+app\UserRepository.class
+app\PasswordResetService$Result.class
+app\User.class
