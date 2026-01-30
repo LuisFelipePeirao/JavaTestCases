@@ -1,7 +1,0 @@
-com\unifebe\checkout\App.class
-com\unifebe\checkout\dominio\CheckoutService.class
-com\unifebe\checkout\infra\NotificadorConsole.class
-com\unifebe\checkout\dominio\Resultado.class
-com\unifebe\checkout\infra\PagamentoGatewayFake.class
-com\unifebe\checkout\portas\Notificador.class
-com\unifebe\checkout\portas\PagamentoGateway.class

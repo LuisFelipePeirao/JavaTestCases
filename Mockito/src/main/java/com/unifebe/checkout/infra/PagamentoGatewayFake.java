@@ -1,6 +1,6 @@
 package com.unifebe.checkout.infra;
 
-import com.empresa.checkout.portas.PagamentoGateway;
+import com.unifebe.checkout.portas.PagamentoGateway;
 
 public class PagamentoGatewayFake implements PagamentoGateway {
 
