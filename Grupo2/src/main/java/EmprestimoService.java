@@ -53,7 +53,6 @@ public class EmprestimoService {
             return new ResultadoEmprestimo(false, "Este livro já está disponível (não consta como alugado)");
         }
 
-        // devolve (simplificado: não estamos rastreando "qual usuário pegou qual livro")
         livro.setDisponivel(true);
         usuario.decrementarEmprestimos();
 

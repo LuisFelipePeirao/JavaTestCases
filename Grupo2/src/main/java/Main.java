@@ -6,17 +6,16 @@ public class Main {
 
     public static void main(String[] args) {
 
-        // 3 livros estáticos
         Map<String, Livro> livros = new LinkedHashMap<>();
         livros.put("L1", new Livro("L1", "Clean Code"));
         livros.put("L2", new Livro("L2", "Effective Java"));
         livros.put("L3", new Livro("L3", "Java: Como Programar"));
 
-        // 3 usuários estáticos (2 normais + 1 inadimplente)
+
         Map<String, Usuario> usuarios = new LinkedHashMap<>();
         usuarios.put("U1", new Usuario("U1", "Ana", false));
         usuarios.put("U2", new Usuario("U2", "Bruno", false));
-        usuarios.put("U3", new Usuario("U3", "Carla", true)); // inadimplente
+        usuarios.put("U3", new Usuario("U3", "Carla", true)); 
 
         EmprestimoService service = new EmprestimoService();
 
@@ -32,7 +31,7 @@ public class Main {
                     "Escolha:"
             );
 
-            if (input == null) break; // cancel
+            if (input == null) break; 
 
             try {
                 opcao = Integer.parseInt(input.trim());
